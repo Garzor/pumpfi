@@ -4,39 +4,39 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: 11 14% 6%;
-  --foreground: 210 20% 96%;
-  --card: 210 20% 11%;
-  --card-foreground: 210 20% 96%;
-  --popover: 210 20% 11%;
-  --popover-foreground: 210 20% 96%;
-  --primary: 142 71% 45%;
+  --background: 0 0% 100%;
+  --foreground: 0 0% 10%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 10%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 10%;
+  --primary: 0 84% 60%;
   --primary-foreground: 0 0% 100%;
-  --secondary: 210 20% 15%;
-  --secondary-foreground: 210 20% 96%;
-  --muted: 210 20% 15%;
-  --muted-foreground: 215 16% 47%;
-  --accent: 210 20% 15%;
-  --accent-foreground: 210 20% 96%;
+  --secondary: 0 0% 96%;
+  --secondary-foreground: 0 0% 10%;
+  --muted: 0 0% 96%;
+  --muted-foreground: 0 0% 45%;
+  --accent: 0 0% 96%;
+  --accent-foreground: 0 0% 10%;
   --destructive: 0 84% 60%;
-  --destructive-foreground: 0 0% 98%;
-  --border: 0 0% 100%;
-  --input: 210 20% 11%;
-  --ring: 142 71% 45%;
-  --chart-1: 142 71% 45%;
-  --chart-2: 173 58% 39%;
-  --chart-3: 197 37% 24%;
-  --chart-4: 43 74% 66%;
-  --chart-5: 27 87% 67%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 0 0% 90%;
+  --input: 0 0% 100%;
+  --ring: 0 84% 60%;
+  --chart-1: 0 84% 60%;
+  --chart-2: 340 75% 55%;
+  --chart-3: 350 80% 50%;
+  --chart-4: 10 70% 60%;
+  --chart-5: 20 80% 65%;
   --radius: 1rem;
-  --sidebar: 210 20% 9%;
-  --sidebar-foreground: 210 20% 96%;
-  --sidebar-primary: 142 71% 45%;
+  --sidebar: 0 0% 98%;
+  --sidebar-foreground: 0 0% 10%;
+  --sidebar-primary: 0 84% 60%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 210 20% 15%;
-  --sidebar-accent-foreground: 210 20% 96%;
-  --sidebar-border: 0 0% 100%;
-  --sidebar-ring: 142 71% 45%;
+  --sidebar-accent: 0 0% 96%;
+  --sidebar-accent-foreground: 0 0% 10%;
+  --sidebar-border: 0 0% 90%;
+  --sidebar-ring: 0 84% 60%;
 }
 
 @theme inline {
@@ -85,6 +85,24 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-[#0B0D10] text-[#F5F7FA];
+    @apply bg-white text-[#1A1A1A];
+  }
+}
+
+@keyframes float-pill-primary {
+  0%, 100% {
+    transform: translate(0, 0) rotate(-18deg);
+  }
+  50% {
+    transform: translate(10px, -6px) rotate(-20deg);
+  }
+}
+
+@keyframes float-pill-secondary {
+  0%, 100% {
+    transform: translate(0, 0) rotate(18deg);
+  }
+  50% {
+    transform: translate(-8px, 12px) rotate(20deg);
   }
 }

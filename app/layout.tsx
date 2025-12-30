@@ -7,30 +7,30 @@ import "./globals.css"
 const geist = Geist({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Sendly - Decide where fees go",
+  title: "PumpFi - Decide where fees go",
   description: "Create real pump.fun tokens and send creator fees to any wallet.",
   generator: "v0.app",
   icons: {
-    icon: "/SENDLYpfp.png",
-    apple: "/SENDLYpfp.png",
+    icon: "/pumpfi.png",
+    apple: "/pumpfi.png",
   },
   openGraph: {
-    title: "Sendly - Decide where fees go",
+    title: "PumpFi - Decide where fees go",
     description: "Create real pump.fun tokens and send creator fees to any wallet.",
     images: [
       {
-        url: "/SENDLYpfp.png",
+        url: "/pumpfi.png",
         width: 1200,
         height: 630,
-        alt: "Sendly",
+        alt: "PumpFi",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sendly - Decide where fees go",
+    title: "PumpFi - Decide where fees go",
     description: "Create real pump.fun tokens and send creator fees to any wallet.",
-    images: ["/SENDLYpfp.png"],
+    images: ["/pumpfi.png"],
   },
 }
 

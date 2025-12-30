@@ -70,14 +70,14 @@ export default function LaunchPage() {
   const totalCost = platformFee + initialBuy
 
   return (
-    <div className="min-h-screen bg-[#0B0D10]">
+    <div className="min-h-screen bg-white">
       <Header />
       <main className="px-6 py-12">
         <div className="mx-auto max-w-7xl">
-          <h1 className="mb-2 text-4xl font-bold tracking-tight text-[#F5F7FA]">
-            Launch with Sendly
+          <h1 className="mb-2 text-4xl font-bold tracking-tight text-[#1A1A1A]">
+            Launch with PumpFi
           </h1>
-          <p className="mb-8 text-[#A0A7B4]">
+          <p className="mb-8 text-gray-600">
             Create your token on pump.fun with custom creator fee sending
           </p>
 
@@ -85,8 +85,8 @@ export default function LaunchPage() {
             {/* Left Column - Form */}
             <div className="lg:col-span-2 space-y-6">
               {/* Token Details Card */}
-              <div className="rounded-2xl border border-white/6 bg-[#14171C] p-6 shadow-sm">
-                <h2 className="mb-6 text-xl font-semibold text-[#F5F7FA]">Token Details</h2>
+              <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
+                <h2 className="mb-6 text-xl font-semibold text-[#1A1A1A]">Token Details</h2>
 
                 {/* Image Upload + Name/Ticker Row */}
                 <div className="mb-6 flex flex-col gap-4 sm:flex-row">
@@ -103,7 +103,7 @@ export default function LaunchPage() {
                       />
                       <label
                         htmlFor="image-upload"
-                        className="group relative flex h-32 w-32 cursor-pointer items-center justify-center rounded-lg border-2 border-dashed border-white/6 bg-[#0B0D10] transition-colors hover:border-white/10 hover:bg-white/5"
+                        className="group relative flex h-32 w-32 cursor-pointer items-center justify-center rounded-lg border-2 border-dashed border-gray-200 bg-white transition-colors hover:border-gray-300 hover:bg-gray-50"
                       >
                         {imagePreview ? (
                           <>
@@ -172,11 +172,11 @@ export default function LaunchPage() {
               </div>
 
               {/* Social Links Card */}
-              <div className="rounded-2xl border border-white/6 bg-[#14171C] shadow-sm">
+              <div className="rounded-2xl border border-gray-200 bg-white shadow-sm">
                 <Accordion type="single" collapsible defaultValue="social">
                   <AccordionItem value="social" className="border-none">
                     <AccordionTrigger className="px-6 py-4 hover:no-underline">
-                      <span className="text-xl font-semibold text-[#F5F7FA]">Add social links</span>
+                      <span className="text-xl font-semibold text-[#1A1A1A]">Add social links</span>
                     </AccordionTrigger>
                     <AccordionContent className="px-6 pb-6">
                       <div className="space-y-4">
@@ -211,12 +211,12 @@ export default function LaunchPage() {
               </div>
 
               {/* Creator Fee Routing Card */}
-              <div className="rounded-2xl border border-white/6 bg-[#14171C] p-6 shadow-sm">
+              <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
                 <div className="mb-6">
                   <div className="mb-4 flex items-center justify-between">
                     <div>
-                      <h2 className="text-xl font-semibold text-[#F5F7FA]">Creator Fee Sending</h2>
-                      <p className="mt-1 text-sm text-[#A0A7B4]">
+                      <h2 className="text-xl font-semibold text-[#1A1A1A]">Creator Fee Sending</h2>
+                      <p className="mt-1 text-sm text-gray-600">
                         Send creator fees to a different recipient instead of the launching wallet.
                       </p>
                     </div>
@@ -227,10 +227,10 @@ export default function LaunchPage() {
                 {feeRouting ? (
                   <div className="space-y-4">
                     {/* Segmented Control */}
-                    <div className="flex gap-2 rounded-lg border border-white/6 bg-[#0B0D10] p-1">
+                    <div className="flex gap-2 rounded-lg border border-gray-200 bg-white p-1">
                       <button
                         type="button"
-                        className="flex-1 rounded-md bg-[#14171C] px-4 py-2 text-sm font-medium text-[#F5F7FA] shadow-sm"
+                        className="flex-1 rounded-md bg-[#14171C] px-4 py-2 text-sm font-medium text-[#1A1A1A] shadow-sm"
                       >
                         Wallet Address
                       </button>
@@ -241,7 +241,7 @@ export default function LaunchPage() {
                       >
                         <span className="flex items-center justify-center gap-2">
                           X Account
-                          <span className="rounded-full bg-white/10 px-2 py-0.5 text-xs">Soon</span>
+                          <span className="rounded-full bg-gray-100 px-2 py-0.5 text-xs">Soon</span>
                         </span>
                       </button>
                     </div>
@@ -264,7 +264,7 @@ export default function LaunchPage() {
                           variant="ghost"
                           size="sm"
                           onClick={handlePaste}
-                          className="absolute right-2 top-1/2 -translate-y-1/2 text-xs text-[#A0A7B4] hover:text-[#F5F7FA]"
+                          className="absolute right-2 top-1/2 -translate-y-1/2 text-xs text-gray-600 hover:text-[#1A1A1A]"
                         >
                           Paste
                         </Button>
@@ -272,14 +272,14 @@ export default function LaunchPage() {
                     </div>
 
                     {/* Fee Split Display */}
-                    <div className="rounded-xl border-2 border-white/6 bg-[#0B0D10] p-6">
+                    <div className="rounded-xl border-2 border-gray-200 bg-white p-6">
                       <div className="mb-4 space-y-2">
                         <div className="flex items-center justify-between">
-                          <span className="text-sm text-[#A0A7B4]">Recipient receives</span>
-                          <span className="text-2xl font-bold text-[#22C55E]">100%</span>
+                          <span className="text-sm text-gray-600">Recipient receives</span>
+                          <span className="text-2xl font-bold text-[#EF4444]">100%</span>
                         </div>
                         <div className="flex items-center justify-between">
-                          <span className="text-sm text-[#A0A7B4]">You receive</span>
+                          <span className="text-sm text-gray-600">You receive</span>
                           <span className="text-2xl font-bold text-[#7B8290]">0%</span>
                         </div>
                       </div>
@@ -296,15 +296,15 @@ export default function LaunchPage() {
                     </div>
                   </div>
                 ) : (
-                  <div className="rounded-lg border border-white/6 bg-[#0B0D10] p-4 text-sm text-[#A0A7B4]">
+                  <div className="rounded-lg border border-gray-200 bg-white p-4 text-sm text-gray-600">
                     Creator fees will go to your connected wallet.
                   </div>
                 )}
               </div>
 
               {/* Initial Buy Card */}
-              <div className="rounded-2xl border border-white/6 bg-[#14171C] p-6 shadow-sm">
-                <h2 className="mb-4 text-xl font-semibold text-[#F5F7FA]">Initial Buy (optional)</h2>
+              <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
+                <h2 className="mb-4 text-xl font-semibold text-[#1A1A1A]">Initial Buy (optional)</h2>
                 <div className="mb-4">
                   <Label htmlFor="initial-buy" className="mb-2 block">
                     SOL Amount
@@ -315,7 +315,7 @@ export default function LaunchPage() {
                       variant="outline"
                       size="icon"
                       onClick={() => setInitialBuy(Math.max(0, initialBuy - 0.1))}
-                      className="h-10 w-10 border-white/6 bg-[#14171C] text-[#F5F7FA] hover:bg-[#171B21]"
+                      className="h-10 w-10 border-gray-200 bg-white text-[#1A1A1A] hover:bg-gray-50"
                     >
                       <Minus className="h-4 w-4" />
                     </Button>
@@ -333,7 +333,7 @@ export default function LaunchPage() {
                       variant="outline"
                       size="icon"
                       onClick={() => setInitialBuy(initialBuy + 0.1)}
-                      className="h-10 w-10 border-white/6 bg-[#14171C] text-[#F5F7FA] hover:bg-[#171B21]"
+                      className="h-10 w-10 border-gray-200 bg-white text-[#1A1A1A] hover:bg-gray-50"
                     >
                       <Plus className="h-4 w-4" />
                     </Button>
@@ -347,11 +347,11 @@ export default function LaunchPage() {
 
             {/* Right Column - Sticky Summary */}
             <div className="lg:col-span-1">
-              <div className="sticky top-6 rounded-2xl border border-white/6 bg-[#171B21] p-6 shadow-sm">
-                <h3 className="mb-6 text-lg font-semibold text-[#F5F7FA]">Launch Summary</h3>
+              <div className="sticky top-6 rounded-2xl border border-gray-200 bg-gray-50 p-6 shadow-sm">
+                <h3 className="mb-6 text-lg font-semibold text-[#1A1A1A]">Launch Summary</h3>
 
                 {/* Token Preview */}
-                <div className="mb-6 flex items-center gap-3 rounded-lg border border-white/6 bg-[#0B0D10] p-3">
+                <div className="mb-6 flex items-center gap-3 rounded-lg border border-gray-200 bg-white p-3">
                   {imagePreview ? (
                     <img
                       src={imagePreview}
@@ -359,13 +359,13 @@ export default function LaunchPage() {
                       className="h-12 w-12 rounded-lg object-cover"
                     />
                   ) : (
-                    <div className="h-12 w-12 rounded-lg bg-white/5" />
+                    <div className="h-12 w-12 rounded-lg bg-gray-100" />
                   )}
                   <div className="flex-1 min-w-0">
-                    <div className="truncate font-medium text-[#F5F7FA]">
+                    <div className="truncate font-medium text-[#1A1A1A]">
                       {tokenName || "Token Name"}
                     </div>
-                    <div className="text-sm text-[#A0A7B4]">${ticker || "TICKER"}</div>
+                    <div className="text-sm text-gray-600">${ticker || "TICKER"}</div>
                   </div>
                 </div>
 
@@ -374,37 +374,37 @@ export default function LaunchPage() {
                   <div className="text-xs font-medium text-[#7B8290]">Fee Recipient</div>
                   {feeRouting && feeRecipient ? (
                     <div className="flex items-center gap-2">
-                      <span className="font-mono text-sm text-[#F5F7FA]">
+                      <span className="font-mono text-sm text-[#1A1A1A]">
                         {truncateAddress(feeRecipient)}
                       </span>
                       <Button
                         type="button"
                         variant="ghost"
                         size="icon"
-                        className="h-6 w-6 text-[#A0A7B4] hover:text-[#F5F7FA]"
+                        className="h-6 w-6 text-gray-600 hover:text-[#1A1A1A]"
                         onClick={() => navigator.clipboard.writeText(feeRecipient)}
                       >
                         <Copy className="h-3.5 w-3.5" />
                       </Button>
                     </div>
                   ) : (
-                    <span className="text-sm text-[#A0A7B4]">Your connected wallet</span>
+                    <span className="text-sm text-gray-600">Your connected wallet</span>
                   )}
                 </div>
 
                 {/* Fee Split */}
-                <div className="mb-6 space-y-2 border-t border-white/6 pt-4">
+                <div className="mb-6 space-y-2 border-t border-gray-200 pt-4">
                   <div className="text-xs font-medium text-[#7B8290]">Fee Split</div>
                   <div className="space-y-1 text-sm">
                     <div className="flex justify-between">
-                      <span className="text-[#A0A7B4]">Recipient</span>
-                      <span className="font-medium text-[#22C55E]">
+                      <span className="text-gray-600">Recipient</span>
+                      <span className="font-medium text-[#EF4444]">
                         {feeRouting ? "100%" : "0%"}
                       </span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-[#A0A7B4]">You</span>
-                      <span className="font-medium text-[#F5F7FA]">
+                      <span className="text-gray-600">You</span>
+                      <span className="font-medium text-[#1A1A1A]">
                         {feeRouting ? "0%" : "100%"}
                       </span>
                     </div>
@@ -412,20 +412,20 @@ export default function LaunchPage() {
                 </div>
 
                 {/* Cost Breakdown */}
-                <div className="mb-6 space-y-2 border-t border-white/6 pt-4">
+                <div className="mb-6 space-y-2 border-t border-gray-200 pt-4">
                   <div className="text-xs font-medium text-[#7B8290]">Cost Breakdown</div>
                   <div className="space-y-1 text-sm">
                     <div className="flex justify-between">
-                      <span className="text-[#A0A7B4]">Platform fee</span>
-                      <span className="font-medium text-[#F5F7FA]">{platformFee} SOL</span>
+                      <span className="text-gray-600">Platform fee</span>
+                      <span className="font-medium text-[#1A1A1A]">{platformFee} SOL</span>
                     </div>
                     {initialBuy > 0 && (
                       <div className="flex justify-between">
-                        <span className="text-[#A0A7B4]">Initial buy</span>
-                        <span className="font-medium text-[#F5F7FA]">{initialBuy} SOL</span>
+                        <span className="text-gray-600">Initial buy</span>
+                        <span className="font-medium text-[#1A1A1A]">{initialBuy} SOL</span>
                       </div>
                     )}
-                    <div className="flex justify-between border-t border-white/6 pt-2 font-semibold text-[#22C55E]">
+                    <div className="flex justify-between border-t border-gray-200 pt-2 font-semibold text-[#EF4444]">
                       <span>Estimated total</span>
                       <span>{totalCost} SOL</span>
                     </div>
@@ -434,7 +434,7 @@ export default function LaunchPage() {
 
                 {/* CTA */}
                 <Button
-                  className="mb-4 w-full rounded-full bg-[#22C55E] text-white shadow-lg transition-all hover:bg-[#16A34A] hover:shadow-[0_0_20px_rgba(34,197,94,0.35)]"
+                  className="mb-4 w-full rounded-full bg-[#EF4444] text-white shadow-lg transition-all hover:bg-[#DC2626] hover:shadow-[0_0_20px_rgba(239,68,68,0.35)]"
                   size="lg"
                   onClick={() => setIsWalletConnected(!isWalletConnected)}
                 >
@@ -460,17 +460,17 @@ export default function LaunchPage() {
                 </div>
 
                 {/* Footer Links */}
-                <div className="space-y-2 border-t border-white/6 pt-4">
+                <div className="space-y-2 border-t border-gray-200 pt-4">
                   <a
                     href="/dashboard"
-                    className="flex items-center justify-between text-sm text-[#A0A7B4] transition-colors hover:text-[#22C55E]"
+                    className="flex items-center justify-between text-sm text-gray-600 transition-colors hover:text-[#EF4444]"
                   >
                     <span>Need to claim fees?</span>
                     <ChevronRight className="h-4 w-4" />
                   </a>
                   <a
                     href="/docs"
-                    className="flex items-center justify-between text-sm text-[#A0A7B4] transition-colors hover:text-[#22C55E]"
+                    className="flex items-center justify-between text-sm text-gray-600 transition-colors hover:text-[#EF4444]"
                   >
                     <span>Read Docs</span>
                     <BookOpen className="h-4 w-4" />

@@ -4,7 +4,7 @@ import { Sections } from "@/components/sections"
 
 export default function Page() {
   return (
-    <div className="min-h-screen bg-[#0B0D10]">
+    <div className="min-h-screen bg-white">
       <Header />
       <Hero />
       <Sections />
